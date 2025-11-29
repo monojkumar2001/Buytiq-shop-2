@@ -1,0 +1,6 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <text x="50%" y="50%" font-size="24" font-family="Arial, sans-serif" fill="#000" text-anchor="middle" dy=".3em">
+    BuyTiq
+  </text>
+  <animateTransform attributeType="XML" attributeName="transform" type="rotate" from="0 100 100" to="360 100 100" dur="2s" repeatCount="indefinite"/>
+</svg>
